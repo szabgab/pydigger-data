@@ -1,7 +1,7 @@
 {
   "name": "wiaudit",
-  "version": "0.1.7",
-  "summary": "Workload Identity Auditor: finds risky OIDC trust between GitHub Actions and Azure, and explains why a workflow cannot get a token.",
+  "version": "0.1.10",
+  "summary": "Fix AADSTS700213 and audit GitHub Actions to Azure OIDC: finds risky federated credentials (workload identity federation) in Entra ID and explains why azure/login cannot get a token.",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": "https://github.com/wiaudit/wiaudit",
@@ -12,7 +12,7 @@
   "repository_source": "project_urls.homepage",
   "download": null,
   "download_source": null,
-  "pub_date": 1795681499,
+  "pub_date": 1795903109,
   "project_urls": {
     "Homepage": "https://github.com/wiaudit/wiaudit",
     "Issues": "https://github.com/wiaudit/wiaudit/issues"
