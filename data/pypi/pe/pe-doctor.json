@@ -1,26 +1,28 @@
 {
   "name": "pe-doctor",
-  "version": "1.0.4",
-  "summary": "Diagnose and restore broken PE/DLL files: XOR encryption, wiped export tables, bad entry points, truncated sections.",
+  "version": "1.0.7",
+  "summary": "Diagnose and restore broken PE/DLL files. Explains why a DLL fails to load (bad entry point, wiped export table, XOR-encrypted section, truncated file) and repairs it.",
   "license": "MIT",
   "license_expression": null,
-  "home_page": "https://github.com/gem3match-dev/match3-canvas-engine/blob/main/pe-doctor-tool.md",
+  "home_page": "https://github.com/gem3match-dev/pe-doctor",
   "home_page_source": "project_urls.homepage",
   "maintainer": null,
   "author": "gem3match-dev",
-  "repository": "https://github.com/gem3match-dev/match3-canvas-engine",
+  "repository": "https://github.com/gem3match-dev/pe-doctor",
   "repository_source": "project_urls.source",
   "download": null,
   "download_source": null,
-  "pub_date": 1795954736,
+  "pub_date": 1795958531,
   "project_urls": {
-    "Homepage": "https://github.com/gem3match-dev/match3-canvas-engine/blob/main/pe-doctor-tool.md",
-    "Source": "https://github.com/gem3match-dev/match3-canvas-engine"
+    "Changelog": "https://github.com/gem3match-dev/pe-doctor/releases",
+    "Source": "https://github.com/gem3match-dev/pe-doctor",
+    "Homepage": "https://github.com/gem3match-dev/pe-doctor",
+    "Issues": "https://github.com/gem3match-dev/pe-doctor/issues"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,
   "has_dependabot": false,
-  "has_pyproject_toml": false,
+  "has_pyproject_toml": true,
   "has_setup_py": false,
   "has_setup_cfg": false
 }
