@@ -1,0 +1,26 @@
+{
+  "name": "retex-data",
+  "version": "2026.1.0",
+  "summary": "TeX Live packages for retex without a TeX Live installation: the archive of its bundle core",
+  "license": "# Licensing of retex-data\n        \n        The crate's own files (`build.rs`, `src/`, `Cargo.toml`, the list\n        `core.txt`, its documents in `core/` and this text) are under CC0-1.0,\n        as retex.\n        \n        The archive `retex-core-YEAR.tar.xz` holds unmodified files of TeX Live\n        packages. Each keeps the licence its package has in TeX Live:\n        \n        - the LaTeX Project Public License (1.3c, 1.3 and 1.2) for most macro\n          packages;\n        - the GNU General Public License (version 2 for luaotfload and lualibs,\n          version 3 for preview, either for pdftex, mptopdf and fontname), whose\n          packages' source containers are in the archive's `sources/`;\n        - the GNU Lesser General Public License 2.1 (kpathsea's `texmf.cnf`);\n        - the SIL Open Font License 1.1 (the AMS fonts);\n        - the GUST Font License (Latin Modern);\n        - Knuth's terms (Computer Modern, plain TeX's files, BibTeX's styles);\n        - public domain (graphics-cfg, tex-ini-files), and the terms in the\n          file headers of hyphen-base, hyphen-english and latexconfig, which\n          have no catalogue entry;\n        - Unicode's licence for the data of unicode-data.\n        \n        The archive's `MANIFEST.toml` gives each package's licence identifiers\n        and the licence files that apply to it, which are in its `LICENSES/`\n        directory. Of `lm` (Latin Modern), the archive leaves out the Type 1\n        fonts and the TFM and AFM metrics; the complete package is in TeX Live's\n        repository, which the manifest names.\n        ",
+  "license_expression": null,
+  "home_page": "https://gitlab.com/severin-lemaignan/retex",
+  "home_page_source": "project_urls.homepage",
+  "maintainer": null,
+  "author": null,
+  "repository": "https://gitlab.com/severin-lemaignan/retex",
+  "repository_source": "project_urls.repository",
+  "download": null,
+  "download_source": null,
+  "pub_date": 1795960454,
+  "project_urls": {
+    "Homepage": "https://gitlab.com/severin-lemaignan/retex",
+    "Repository": "https://gitlab.com/severin-lemaignan/retex"
+  },
+  "has_github_actions": null,
+  "has_gitlab_pipeline": true,
+  "has_dependabot": null,
+  "has_pyproject_toml": false,
+  "has_setup_py": false,
+  "has_setup_cfg": false
+}
