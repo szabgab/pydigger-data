@@ -1,7 +1,7 @@
 {
   "name": "apiverve-emailvalidator",
-  "version": "1.2.2",
-  "summary": "Email Validator checks whether an email address is valid, deliverable and safe. It validates the format, resolves the domain's mail (MX) records, flags disposable and role-based addresses, and returns a composite risk score with typo correction.",
+  "version": "1.2.7",
+  "summary": "Email Validator is an email validation API that checks whether an address is well-formed, whether its domain can receive mail, and whether it is safe to accept. It validates the format, resolves MX records, checks for SPF and DMARC, flags disposable, role and free-provider addresses, and returns a normalized address for spotting duplicates. Paid plans add a risk score, typo correction, the mail provider and what a role mailbox is for (support, billing, noreply and so on).",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://apiverve.com/marketplace/emailvalidator?utm_source=pypi&utm_medium=referral&utm_content=homepage",
@@ -12,11 +12,11 @@
   "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1792532187,
+  "pub_date": 1796071408,
   "project_urls": {
-    "Twitter": "https://twitter.com/apivervehq",
-    "Documentation": "https://docs.apiverve.com/ref/emailvalidator?utm_source=pypi&utm_medium=referral&utm_content=docs",
     "Repository": "https://github.com/apiverve/emailvalidator-api",
+    "Documentation": "https://docs.apiverve.com/ref/emailvalidator?utm_source=pypi&utm_medium=referral&utm_content=docs",
+    "Twitter": "https://twitter.com/apivervehq",
     "Homepage": "https://apiverve.com/marketplace/emailvalidator?utm_source=pypi&utm_medium=referral&utm_content=homepage"
   },
   "has_github_actions": false,
