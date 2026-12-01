@@ -1,26 +1,28 @@
 {
   "name": "watchlight-langgraph",
-  "version": "0.5.0",
-  "summary": "Governance primitives for LangGraph agents with Watchlight: authorize gated actions, validate plans, spawn attenuated sub-agents.",
-  "license": "Apache-2.0",
-  "license_expression": null,
+  "version": "0.5.3",
+  "summary": "Watchlight governance for LangGraph agents: while a governed run is open, every tool a ToolNode runs is decided by policy before it runs, fail-closed. Also explicit calls to authorize actions, validate plans and spawn attenuated sub-agents. Independent plugin, not affiliated with or endorsed by LangChain.",
+  "license": null,
+  "license_expression": "Apache-2.0",
   "home_page": "https://watchlight.ai",
   "home_page_source": "project_urls.homepage",
   "maintainer": null,
   "author": null,
-  "repository": "https://watchlight.ai",
-  "repository_source": "project_urls.homepage",
+  "repository": "https://github.com/watchlight-ai-beacon/watchlight-de",
+  "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1792263118,
+  "pub_date": 1796159980,
   "project_urls": {
-    "Homepage": "https://watchlight.ai",
-    "Documentation": "https://docs.watchlight.ai/de"
+    "Issues": "https://github.com/watchlight-ai-beacon/watchlight-de/issues",
+    "Repository": "https://github.com/watchlight-ai-beacon/watchlight-de",
+    "Documentation": "https://docs.watchlight.ai/de",
+    "Homepage": "https://watchlight.ai"
   },
-  "has_github_actions": null,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
-  "has_dependabot": null,
-  "has_pyproject_toml": null,
-  "has_setup_py": null,
-  "has_setup_cfg": null
+  "has_dependabot": true,
+  "has_pyproject_toml": true,
+  "has_setup_py": false,
+  "has_setup_cfg": false
 }
