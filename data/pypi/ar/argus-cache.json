@@ -1,28 +1,28 @@
 {
   "name": "argus-cache",
-  "version": "0.8.1",
-  "summary": "Paged KV-cache memory manager for LLM runtimes: GPU/pinned/RAM/disk tiers for llama.cpp with exact CUDA attention, plus a quantized-tier research path for HuggingFace",
+  "version": "2.0.1",
+  "summary": "Hardware-aware adaptive compute and memory runtime for llama.cpp: P3 prefill, S1/K1 KV tiers, elastic RAM watchdog, single-pass VoC dynamic moe_top_k, and bare chat UI",
   "license": "Apache-2.0",
   "license_expression": null,
-  "home_page": "https://github.com/Zwannfrederick/ARGUS-Anchored-Random-Geometric-Unbiased-Storage",
+  "home_page": "https://github.com/Zwannfrederick/argus",
   "home_page_source": "project_urls.homepage",
   "maintainer": null,
   "author": "Muhammed Emin Çelik",
-  "repository": "https://github.com/Zwannfrederick/ARGUS-Anchored-Random-Geometric-Unbiased-Storage",
+  "repository": "https://github.com/Zwannfrederick/argus",
   "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1793907504,
+  "pub_date": 1796221033,
   "project_urls": {
-    "Changelog": "https://github.com/Zwannfrederick/ARGUS-Anchored-Random-Geometric-Unbiased-Storage/blob/main/CHANGELOG.md",
-    "Repository": "https://github.com/Zwannfrederick/ARGUS-Anchored-Random-Geometric-Unbiased-Storage",
-    "Issues": "https://github.com/Zwannfrederick/ARGUS-Anchored-Random-Geometric-Unbiased-Storage/issues",
-    "Homepage": "https://github.com/Zwannfrederick/ARGUS-Anchored-Random-Geometric-Unbiased-Storage"
+    "Issues": "https://github.com/Zwannfrederick/argus/issues",
+    "Repository": "https://github.com/Zwannfrederick/argus",
+    "Changelog": "https://github.com/Zwannfrederick/argus/blob/main/CHANGELOG.md",
+    "Homepage": "https://github.com/Zwannfrederick/argus"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,
   "has_dependabot": false,
   "has_pyproject_toml": true,
-  "has_setup_py": true,
+  "has_setup_py": false,
   "has_setup_cfg": false
 }
