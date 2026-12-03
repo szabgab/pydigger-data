@@ -1,7 +1,7 @@
 {
   "name": "openapi-mcp-gateway",
-  "version": "1.0.0",
-  "summary": "Mount any OpenAPI/Swagger API as an MCP server from one YAML file, with per-user OAuth2, token exchange, and tool shaping that turns raw endpoints into tools an LLM can actually use.",
+  "version": "1.0.1",
+  "summary": "Mount any OpenAPI spec as an MCP server from one YAML file. Fine-grained access control decides who may call each operation and which values the model may send, and dynamic exposure keeps an API of any size within the model's context.",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://github.com/mroops0111/openapi-mcp-gateway",
@@ -12,13 +12,13 @@
   "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1795710856,
+  "pub_date": 1796281848,
   "project_urls": {
-    "Changelog": "https://github.com/mroops0111/openapi-mcp-gateway/releases",
+    "Documentation": "https://mroops0111.github.io/openapi-mcp-gateway/",
     "Homepage": "https://github.com/mroops0111/openapi-mcp-gateway",
     "Issues": "https://github.com/mroops0111/openapi-mcp-gateway/issues",
     "Repository": "https://github.com/mroops0111/openapi-mcp-gateway",
-    "Documentation": "https://mroops0111.github.io/openapi-mcp-gateway/"
+    "Changelog": "https://github.com/mroops0111/openapi-mcp-gateway/releases"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,
