@@ -1,26 +1,28 @@
 {
   "name": "reguard",
-  "version": "0.1.0",
-  "summary": "Reguard for your Python server: one WSGI or ASGI middleware serves /_s/*, adds the script tag, verifies verdicts and sends request summaries (hashes and shapes only).",
+  "version": "0.8.0",
+  "summary": "Reguard for your Python server: one WSGI, ASGI or Django middleware serves /_s/*, adds the script tag, verifies verdicts, can block, and sends request summaries (hashes and shapes only).",
   "license": null,
   "license_expression": "MIT",
   "home_page": "https://reguard.site/",
   "home_page_source": "project_urls.homepage",
   "maintainer": null,
   "author": "Reguard",
-  "repository": "https://reguard.site/",
-  "repository_source": "project_urls.homepage",
+  "repository": "https://github.com/cadenticai/reguard-python",
+  "repository_source": "project_urls.source",
   "download": null,
   "download_source": null,
-  "pub_date": 1796327159,
+  "pub_date": 1796336092,
   "project_urls": {
     "Documentation": "https://reguard.site/docs/python/",
-    "Homepage": "https://reguard.site/"
+    "Homepage": "https://reguard.site/",
+    "Changelog": "https://reguard.site/docs/changelog/",
+    "Source": "https://github.com/cadenticai/reguard-python"
   },
-  "has_github_actions": null,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
-  "has_dependabot": null,
-  "has_pyproject_toml": null,
-  "has_setup_py": null,
-  "has_setup_cfg": null
+  "has_dependabot": false,
+  "has_pyproject_toml": true,
+  "has_setup_py": false,
+  "has_setup_cfg": false
 }
