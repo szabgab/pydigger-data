@@ -1,7 +1,7 @@
 {
   "name": "notari",
-  "version": "0.5.5",
-  "summary": "Scan Git changes for credential patterns and sensitive paths, with optional signed change boundaries.",
+  "version": "0.7.0",
+  "summary": "Catch out-of-scope AI coding agent edits before merge. Check GitHub pull requests against human-approved file scope and export signed audit evidence.",
   "license": null,
   "license_expression": "MIT",
   "home_page": "https://github.com/manumarri-sudo/notari",
@@ -12,18 +12,19 @@
   "repository_source": "project_urls.source",
   "download": null,
   "download_source": null,
-  "pub_date": 1794131905,
+  "pub_date": 1796589192,
   "project_urls": {
+    "Documentation": "https://github.com/manumarri-sudo/notari/blob/main/docs/QUICKSTART.md",
     "Issues": "https://github.com/manumarri-sudo/notari/issues",
     "Source": "https://github.com/manumarri-sudo/notari",
-    "Documentation": "https://github.com/manumarri-sudo/notari#readme",
     "Changelog": "https://github.com/manumarri-sudo/notari/blob/main/CHANGELOG.md",
-    "Homepage": "https://github.com/manumarri-sudo/notari"
+    "Homepage": "https://github.com/manumarri-sudo/notari",
+    "PR Audit Evidence": "https://github.com/manumarri-sudo/notari/blob/main/docs/PR-AUDIT-PACK.md"
   },
-  "has_github_actions": false,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
-  "has_dependabot": false,
-  "has_pyproject_toml": null,
-  "has_setup_py": null,
-  "has_setup_cfg": null
+  "has_dependabot": true,
+  "has_pyproject_toml": true,
+  "has_setup_py": false,
+  "has_setup_cfg": false
 }
