@@ -1,7 +1,7 @@
 {
   "name": "crosstrace",
-  "version": "0.2.2",
-  "summary": "Find the failures your AI agent hides: replay real runs with byte-level provider faults and get a verdict for each",
+  "version": "0.3.3",
+  "summary": "Crash test for AI agents: cut a model stream or lose a tool reply, then see if your agent runs a write twice, acts on half a tool call or hangs. Offline replay, runs in CI.",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://crosstrace-site.vercel.app/",
@@ -12,12 +12,14 @@
   "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1796153534,
+  "pub_date": 1796618649,
   "project_urls": {
+    "Bugs found in real projects": "https://github.com/mac146/crosstrace#bugs-found-in-real-projects",
     "Documentation": "https://github.com/mac146/crosstrace/blob/main/docs/cli.md",
-    "Repository": "https://github.com/mac146/crosstrace",
+    "Benchmarks": "https://github.com/mac146/crosstrace/blob/main/benchmarks/RESULTS.md",
+    "Issues": "https://github.com/mac146/crosstrace/issues",
     "Homepage": "https://crosstrace-site.vercel.app/",
-    "Issues": "https://github.com/mac146/crosstrace/issues"
+    "Repository": "https://github.com/mac146/crosstrace"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,
