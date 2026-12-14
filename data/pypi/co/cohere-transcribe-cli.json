@@ -1,7 +1,7 @@
 {
   "name": "cohere-transcribe-cli",
-  "version": "0.1.0",
-  "summary": "Local CLI for Cohere Transcribe (open-source 2B Conformer ASR).",
+  "version": "0.2.0",
+  "summary": "Local speech-to-text CLI for Cohere Transcribe 2, Nano, and the original Transcribe.",
   "license": null,
   "license_expression": "MIT",
   "home_page": "https://github.com/twangodev/cohere-transcribe-cli",
@@ -12,13 +12,14 @@
   "repository_source": "project_urls.homepage",
   "download": null,
   "download_source": null,
-  "pub_date": 1777580931,
+  "pub_date": 1797209520,
   "project_urls": {
+    "Model": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "Nano": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
     "Homepage": "https://github.com/twangodev/cohere-transcribe-cli",
-    "Issues": "https://github.com/twangodev/cohere-transcribe-cli/issues",
-    "Model": "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+    "Issues": "https://github.com/twangodev/cohere-transcribe-cli/issues"
   },
-  "has_github_actions": false,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
   "has_dependabot": false,
   "has_pyproject_toml": true,
