@@ -1,7 +1,7 @@
 {
   "name": "lite-locator-mcp",
-  "version": "0.3.5",
-  "summary": "Runs manual test cases on any website and writes Playwright scripts that are run on their own before they count. 0.3.5 checks any expected result the page can answer (every item, order, totals) as plain Playwright code. Latest A/B (0.3.3 vs 0.3.2, same LLM, 3 runs per site): 6 of 6 passed vs 5 of 6, fewer LLM calls, cost per case in USD.",
+  "version": "0.3.7",
+  "summary": "Runs manual test cases on any website and writes Playwright scripts that are run on their own before they count. 0.3.7 stops repair loops, reads the page (text and a screenshot) when a repair fails, says when a test case itself looks wrong (quoting the page), and sets styled checkboxes without an LLM call. Latest A/B (0.3.3 vs 0.3.2, same LLM, 3 runs per site): 6 of 6 passed vs 5 of 6.",
   "license": null,
   "license_expression": "MIT",
   "home_page": "https://github.com/Praneeth-Palepu/lite-locator-mcp",
@@ -12,12 +12,12 @@
   "repository_source": "project_urls.source",
   "download": null,
   "download_source": null,
-  "pub_date": 1797263619,
+  "pub_date": 1797320582,
   "project_urls": {
-    "Source": "https://github.com/Praneeth-Palepu/lite-locator-mcp",
     "Changelog": "https://github.com/Praneeth-Palepu/lite-locator-mcp/blob/main/CHANGELOG.md",
+    "Homepage": "https://github.com/Praneeth-Palepu/lite-locator-mcp",
     "Issues": "https://github.com/Praneeth-Palepu/lite-locator-mcp/issues",
-    "Homepage": "https://github.com/Praneeth-Palepu/lite-locator-mcp"
+    "Source": "https://github.com/Praneeth-Palepu/lite-locator-mcp"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,
