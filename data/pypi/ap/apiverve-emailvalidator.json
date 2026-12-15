@@ -1,7 +1,7 @@
 {
   "name": "apiverve-emailvalidator",
-  "version": "1.2.7",
-  "summary": "Email Validator is an email validation API that checks whether an address is well-formed, whether its domain can receive mail, and whether it is safe to accept. It validates the format, resolves MX records, checks for SPF and DMARC, flags disposable, role and free-provider addresses, and returns a normalized address for spotting duplicates. Paid plans add a risk score, typo correction, the mail provider and what a role mailbox is for (support, billing, noreply and so on).",
+  "version": "1.2.8",
+  "summary": "Email Validator is an email validation API that checks whether an address is well-formed, whether its domain can receive mail, and whether it is safe to accept. It validates the format, resolves MX records, checks for SPF and DMARC, and flags disposable, role and free-provider addresses. Paid plans add a risk score, typo correction, the mail provider, role purpose, DMARC and SPF policies, a random-username flag, and domain age with domainAge=true.",
   "license": "MIT",
   "license_expression": null,
   "home_page": "https://apiverve.com/marketplace/emailvalidator?utm_source=pypi&utm_medium=referral&utm_content=homepage",
@@ -12,12 +12,12 @@
   "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1796071408,
+  "pub_date": 1797302481,
   "project_urls": {
     "Repository": "https://github.com/apiverve/emailvalidator-api",
-    "Documentation": "https://docs.apiverve.com/ref/emailvalidator?utm_source=pypi&utm_medium=referral&utm_content=docs",
+    "Homepage": "https://apiverve.com/marketplace/emailvalidator?utm_source=pypi&utm_medium=referral&utm_content=homepage",
     "Twitter": "https://twitter.com/apivervehq",
-    "Homepage": "https://apiverve.com/marketplace/emailvalidator?utm_source=pypi&utm_medium=referral&utm_content=homepage"
+    "Documentation": "https://docs.apiverve.com/ref/emailvalidator?utm_source=pypi&utm_medium=referral&utm_content=docs"
   },
   "has_github_actions": false,
   "has_gitlab_pipeline": null,
