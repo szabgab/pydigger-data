@@ -1,7 +1,7 @@
 {
   "name": "balbal",
-  "version": "0.7.2",
-  "summary": "Open speech recognition on CPU: Turkish balbal-v2 and balbal-v2-manas (and models trained on their architectures), the tiny English miskal-en (5.9 MB), plus the experimental Moroccan Darija model balbal-v2e-zellige and Ancient Greek model balbal-v2e-calliope; weights fetched from Hugging Face on first use.",
+  "version": "0.9.0",
+  "summary": "Open speech recognition on CPU and optional NVIDIA GPU: Turkish balbal-v2 and balbal-v2-manas (and models trained on their architectures), the tiny English miskal-en (5.9 MB), plus the experimental Moroccan Darija model balbal-v2e-zellige and Ancient Greek model balbal-v2e-calliope; weights fetched from Hugging Face on first use.",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": "https://erayy.com/balbal",
@@ -12,13 +12,13 @@
   "repository_source": "project_urls.source",
   "download": null,
   "download_source": null,
-  "pub_date": 1797417760,
+  "pub_date": 1797461886,
   "project_urls": {
-    "Source": "https://github.com/erayyap/balbal",
     "Homepage": "https://erayy.com/balbal",
+    "Model: balbal-v2-manas": "https://huggingface.co/erayyapagci/balbal-v2-manas",
     "Model: miskal-en": "https://huggingface.co/freyavoice/miskal-en",
-    "Model: balbal-v2": "https://huggingface.co/erayyapagci/balbal-v2",
-    "Model: balbal-v2-manas": "https://huggingface.co/erayyapagci/balbal-v2-manas"
+    "Source": "https://github.com/erayyap/balbal",
+    "Model: balbal-v2": "https://huggingface.co/erayyapagci/balbal-v2"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,
