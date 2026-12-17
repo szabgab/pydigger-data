@@ -1,23 +1,25 @@
 {
   "name": "nuxs-kernels",
-  "version": "0.1.0a1",
-  "summary": "Triton top-k routing and gradients for adaptive-compute mixture-of-experts models",
+  "version": "0.1.0",
+  "summary": "NuXS training and inference kernels for NVIDIA Hopper, Torch 2.13 and CUDA 13",
   "license": null,
-  "license_expression": "BSD-3-Clause",
+  "license_expression": "BSD-3-Clause AND Apache-2.0 AND MIT AND LicenseRef-NVIDIA-NVSHMEM",
   "home_page": null,
   "home_page_source": null,
   "maintainer": null,
   "author": null,
-  "repository": null,
-  "repository_source": null,
+  "repository": "https://github.com/perceptron-ai-inc/nuxs",
+  "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1797517516,
-  "project_urls": {},
-  "has_github_actions": null,
+  "pub_date": 1797530601,
+  "project_urls": {
+    "Repository": "https://github.com/perceptron-ai-inc/nuxs"
+  },
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
-  "has_dependabot": null,
-  "has_pyproject_toml": null,
-  "has_setup_py": null,
-  "has_setup_cfg": null
+  "has_dependabot": false,
+  "has_pyproject_toml": true,
+  "has_setup_py": false,
+  "has_setup_cfg": false
 }
