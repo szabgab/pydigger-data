@@ -1,10 +1,10 @@
 {
   "name": "langchain-voxell",
-  "version": "0.1.0",
-  "summary": "LangChain embeddings for Forge — Voxell's text-embedding API (turbo/pro/ultra; ultra = Qwen3-Embedding-8B, ~75+ avg MTEB, #4 English).",
+  "version": "0.1.2",
+  "summary": "LangChain embeddings for Forge, Voxell's hosted text-embedding, neural reranking, and Streamable HTTP MCP platform (turbo and pro Matryoshka tiers).",
   "license": "MIT",
   "license_expression": null,
-  "home_page": "https://voxell.ai/forge",
+  "home_page": "https://voxell.ai/",
   "home_page_source": "project_urls.homepage",
   "maintainer": null,
   "author": "Voxell, Inc.",
@@ -12,16 +12,20 @@
   "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1780171708,
+  "pub_date": 1797678877,
   "project_urls": {
-    "Issues": "https://github.com/VoxellInc/langchain-voxell/issues",
-    "Homepage": "https://voxell.ai/forge",
-    "Repository": "https://github.com/VoxellInc/langchain-voxell"
+    "Documentation": "https://voxell.ai/docs/",
+    "Public Docs Auditor": "https://voxell.ai/audit/",
+    "Benchmarks & Receipts": "https://voxell.ai/retrieval/",
+    "Live MCP Demo": "https://voxell.ai/mcp/#mcp-live-demo",
+    "Repository": "https://github.com/VoxellInc/langchain-voxell",
+    "Homepage": "https://voxell.ai/",
+    "Issues": "https://github.com/VoxellInc/langchain-voxell/issues"
   },
-  "has_github_actions": false,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
   "has_dependabot": false,
-  "has_pyproject_toml": null,
-  "has_setup_py": null,
-  "has_setup_cfg": null
+  "has_pyproject_toml": true,
+  "has_setup_py": false,
+  "has_setup_cfg": false
 }
