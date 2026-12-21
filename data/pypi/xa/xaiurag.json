@@ -1,0 +1,28 @@
+{
+  "name": "xaiurag",
+  "version": "0.9.0",
+  "summary": "Synchronous embedded vector store with a custom binary store and standalone brute-force/HNSW indexes, shaped after the OpenAI Vector Stores API.",
+  "license": "xaiurag — Public Domain Dedication\n         ==================================\n         \n         The author disclaims copyright to this source code. In place of a legal notice,\n         here is a blessing, in the spirit of the project's lineage (SQLite is in the\n         public domain):\n         \n             May you do good and not evil.\n             May you find forgiveness for yourself and forgive others.\n             May you share freely, never taking more than you give.\n         \n         To the extent possible under law, the developers of xaiurag — the development\n         team of Sebyone S.r.l. <developers@sebyone.it> — have dedicated all copyright and\n         related and neighboring rights to this software to the public domain worldwide.\n         This software is distributed without any warranty.\n         \n         See <https://creativecommons.org/publicdomain/zero/1.0/> (CC0 1.0) for a formal,\n         jurisdiction-independent statement of these terms. You may use, copy, modify,\n         merge, publish, distribute, sublicense, and/or sell copies of this software, for\n         any purpose, commercial or non-commercial, and by any means.\n         \n         THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n         IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\n         FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS BE\n         LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN\n         CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n         \n         ---\n         \n         Provenance\n         ----------\n         \n         xaiurag is self-contained and carries no third-party source:\n         \n         - Persistence is a custom append-only binary file-store (src/binary_store.cpp)\n           written from scratch — no SQLite, no SQL, no third-party database code. The\n           single-file, zero-ops persistence *model* is inspired by SQLite, which is\n           itself in the public domain.\n         - The vector indexes (brute-force and HNSW) are a standalone C++ reimplementation\n           of the algorithms of pgvector, with no PostgreSQL code or runtime dependency.\n           (pgvector itself is distributed under the PostgreSQL License.)\n         - The API mirrors the shape of OpenAI's Vector Stores resource.\n         ",
+  "license_expression": null,
+  "home_page": "https://github.com/sebyone/xaiurag",
+  "home_page_source": "project_urls.homepage",
+  "maintainer": null,
+  "author": null,
+  "repository": "https://github.com/sebyone/xaiurag",
+  "repository_source": "project_urls.repository",
+  "download": null,
+  "download_source": null,
+  "pub_date": 1797817309,
+  "project_urls": {
+    "Changelog": "https://github.com/sebyone/xaiurag/blob/main/CHANGELOG.md",
+    "Homepage": "https://github.com/sebyone/xaiurag",
+    "Repository": "https://github.com/sebyone/xaiurag",
+    "Issues": "https://github.com/sebyone/xaiurag/issues"
+  },
+  "has_github_actions": true,
+  "has_gitlab_pipeline": null,
+  "has_dependabot": false,
+  "has_pyproject_toml": true,
+  "has_setup_py": false,
+  "has_setup_cfg": false
+}
