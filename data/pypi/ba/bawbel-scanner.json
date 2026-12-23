@@ -1,7 +1,7 @@
 {
   "name": "bawbel-scanner",
-  "version": "1.2.3",
-  "summary": "Agentic AI component security scanner. Detects AVE vulnerabilities. Produces OWASP AIVSS v0.8 scores.",
+  "version": "1.4.0",
+  "summary": "Security linter and scanner for MCP servers and AI skill files. Detects toxic flows, prompt injection, tool poisoning, and supply chain attacks.",
   "license": "Apache-2.0",
   "license_expression": null,
   "home_page": "https://bawbel.io",
@@ -12,18 +12,18 @@
   "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1779564858,
+  "pub_date": 1797983667,
   "project_urls": {
+    "AVE Standard": "https://github.com/bawbel/ave",
+    "Bug Tracker": "https://github.com/bawbel/scanner/issues",
+    "Changelog": "https://github.com/bawbel/scanner/releases",
     "Homepage": "https://bawbel.io",
     "Repository": "https://github.com/bawbel/scanner",
-    "Documentation": "https://bawbel.io/docs",
-    "Bug Tracker": "https://github.com/bawbel/scanner/issues",
-    "AVE Standard": "https://github.com/bawbel/ave",
-    "Changelog": "https://github.com/bawbel/scanner/releases"
+    "Documentation": "https://bawbel.io/docs"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,
-  "has_dependabot": false,
+  "has_dependabot": true,
   "has_pyproject_toml": true,
   "has_setup_py": false,
   "has_setup_cfg": false
