@@ -1,6 +1,6 @@
 {
   "name": "prompt-prism",
-  "version": "3.2.0",
+  "version": "3.2.1",
   "summary": "Prompt diagnostics, clause attribution, safe prompt pruning, and agent context-rot auditing (SKILL.md, CLAUDE.md, MCP tools) for LLMs.",
   "license": null,
   "license_expression": "MIT",
@@ -8,21 +8,24 @@
   "home_page_source": "project_urls.homepage",
   "maintainer": "Roberto Sanchez",
   "author": "Roberto Sanchez",
-  "repository": "https://github.com/robsanmx/prompt_prism.git",
+  "repository": "https://github.com/robsanmx/prompt_prism",
   "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1797982127,
+  "pub_date": 1798136582,
   "project_urls": {
+    "Paper": "https://github.com/robsanmx/prompt_prism/blob/main/docs/paper/Auditing_Pruning_and_Stabilizing_Compiled_Prompts.pdf",
+    "Homepage": "https://github.com/robsanmx/prompt_prism",
     "Issues": "https://github.com/robsanmx/prompt_prism/issues",
-    "Repository": "https://github.com/robsanmx/prompt_prism.git",
+    "Repository": "https://github.com/robsanmx/prompt_prism",
+    "Benchmarks": "https://github.com/robsanmx/prompt_prism/blob/main/benchmarks/real_agent_audit/REPORT.md",
     "Changelog": "https://github.com/robsanmx/prompt_prism/blob/main/CHANGELOG.md",
-    "Homepage": "https://github.com/robsanmx/prompt_prism"
+    "Documentation": "https://github.com/robsanmx/prompt_prism/blob/main/docs/agent_api.md"
   },
-  "has_github_actions": false,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
-  "has_dependabot": false,
-  "has_pyproject_toml": false,
-  "has_setup_py": false,
+  "has_dependabot": true,
+  "has_pyproject_toml": true,
+  "has_setup_py": true,
   "has_setup_cfg": false
 }
