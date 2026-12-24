@@ -1,9 +1,9 @@
 {
   "name": "playback",
-  "version": "0.1.0",
-  "summary": "Playback — record and replay AI agent runs",
-  "license": "Apache-2.0",
-  "license_expression": null,
+  "version": "0.2.0",
+  "summary": "Regression tests for LLM agents: record tool calls once, replay them on every change, compare with statistics. Self-hosted, no dependencies.",
+  "license": null,
+  "license_expression": "Apache-2.0",
   "home_page": "https://github.com/grapine-ai/playback",
   "home_page_source": "project_urls.homepage",
   "maintainer": null,
@@ -12,16 +12,17 @@
   "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1797581383,
+  "pub_date": 1798087035,
   "project_urls": {
     "Repository": "https://github.com/grapine-ai/playback",
+    "Security": "https://github.com/grapine-ai/playback/blob/main/SECURITY.md",
     "Homepage": "https://github.com/grapine-ai/playback",
     "Issues": "https://github.com/grapine-ai/playback/issues"
   },
-  "has_github_actions": false,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
-  "has_dependabot": false,
-  "has_pyproject_toml": null,
-  "has_setup_py": null,
-  "has_setup_cfg": null
+  "has_dependabot": true,
+  "has_pyproject_toml": true,
+  "has_setup_py": false,
+  "has_setup_cfg": false
 }
