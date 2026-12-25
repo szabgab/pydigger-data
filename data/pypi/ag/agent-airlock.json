@@ -1,7 +1,7 @@
 {
   "name": "agent-airlock",
-  "version": "1.3.9",
-  "summary": "A type-checker and contract layer for AI agent tool calls: in-process, Pydantic-only. Strict argument validation, ghost-argument stripping, and self-healing retries for MCP servers and agent frameworks.",
+  "version": "1.3.13",
+  "summary": "Checks every AI agent tool call before it runs: strict argument validation, policy, and path, URL and shell checks, with a fix hint the model can retry against. In-process for Python tools, and the same decision in front of Claude Code, Codex and other coding agents, MCP servers and gateways. Pydantic-only core.",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": "https://sattyamjjain.github.io/agent-airlock/",
@@ -12,16 +12,16 @@
   "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1797768627,
+  "pub_date": 1798202699,
   "project_urls": {
-    "Documentation": "https://sattyamjjain.github.io/agent-airlock/",
-    "CVE catalog": "https://sattyamjjain.github.io/agent-airlock/cves/",
+    "Issues": "https://github.com/sattyamjjain/agent-airlock/issues",
     "Homepage": "https://sattyamjjain.github.io/agent-airlock/",
     "Benchmarks": "https://github.com/sattyamjjain/agent-airlock/blob/main/BENCHMARK.md",
-    "Issues": "https://github.com/sattyamjjain/agent-airlock/issues",
-    "Author": "https://www.sattyamjjain.in",
     "Changelog": "https://github.com/sattyamjjain/agent-airlock/blob/main/CHANGELOG.md",
-    "Repository": "https://github.com/sattyamjjain/agent-airlock"
+    "Author": "https://www.sattyamjjain.in",
+    "Documentation": "https://sattyamjjain.github.io/agent-airlock/",
+    "Repository": "https://github.com/sattyamjjain/agent-airlock",
+    "CVE catalog": "https://sattyamjjain.github.io/agent-airlock/cves/"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,
