@@ -1,7 +1,7 @@
 {
   "name": "tpu-xfer",
-  "version": "0.0.2",
-  "summary": "A data-movement library for TPU hosts: moves buffers between host memory, local disk, GCS and peer hosts, and imports no jax",
+  "version": "0.0.3",
+  "summary": "Moves large buffers (weights, KV caches, checkpoints) between TPU HBM, host memory, local disk, GCS and peer hosts, with checksums and no daemon. Imports no jax; the HBM client is tpu-xfer-jax",
   "license": null,
   "license_expression": "Apache-2.0",
   "home_page": "https://github.com/salaki/tpu-xfer",
@@ -12,16 +12,20 @@
   "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1797898059,
+  "pub_date": 1798344841,
   "project_urls": {
+    "Changelog": "https://github.com/salaki/tpu-xfer/blob/main/CHANGELOG.md",
+    "Documentation": "https://docs.rs/tpu-xfer",
+    "crates.io": "https://crates.io/crates/tpu-xfer",
+    "Homepage": "https://github.com/salaki/tpu-xfer",
     "Issues": "https://github.com/salaki/tpu-xfer/issues",
     "Repository": "https://github.com/salaki/tpu-xfer",
-    "Homepage": "https://github.com/salaki/tpu-xfer"
+    "Python API": "https://github.com/salaki/tpu-xfer#python-tpu_xfer"
   },
-  "has_github_actions": false,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
   "has_dependabot": false,
-  "has_pyproject_toml": null,
-  "has_setup_py": null,
-  "has_setup_cfg": null
+  "has_pyproject_toml": true,
+  "has_setup_py": false,
+  "has_setup_cfg": false
 }

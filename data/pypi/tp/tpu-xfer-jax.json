@@ -1,26 +1,29 @@
 {
   "name": "tpu-xfer-jax",
-  "version": "0.0.2",
-  "summary": "tpu-xfer's HBM client: the hbm backend (TPU HBM to and from pinned host memory) and the device checksum, over JAX",
+  "version": "0.0.3",
+  "summary": "The HBM client of tpu-xfer: moves bytes between TPU HBM and pinned host memory through JAX, with a device checksum. Pure Python; pins its jax stack exactly",
   "license": null,
   "license_expression": "Apache-2.0",
-  "home_page": null,
-  "home_page_source": null,
+  "home_page": "https://github.com/salaki/tpu-xfer",
+  "home_page_source": "project_urls.homepage",
   "maintainer": null,
   "author": null,
   "repository": "https://github.com/salaki/tpu-xfer",
   "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1797898613,
+  "pub_date": 1798344869,
   "project_urls": {
+    "Documentation": "https://github.com/salaki/tpu-xfer#python-tpu_xfer_jax",
     "Repository": "https://github.com/salaki/tpu-xfer",
-    "Issues": "https://github.com/salaki/tpu-xfer/issues"
+    "Homepage": "https://github.com/salaki/tpu-xfer",
+    "Issues": "https://github.com/salaki/tpu-xfer/issues",
+    "Changelog": "https://github.com/salaki/tpu-xfer/blob/main/CHANGELOG.md"
   },
-  "has_github_actions": false,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
   "has_dependabot": false,
-  "has_pyproject_toml": null,
-  "has_setup_py": null,
-  "has_setup_cfg": null
+  "has_pyproject_toml": true,
+  "has_setup_py": false,
+  "has_setup_cfg": false
 }
