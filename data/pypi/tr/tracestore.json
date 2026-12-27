@@ -1,7 +1,7 @@
 {
   "name": "tracestore",
-  "version": "0.1.0",
-  "summary": "Fast readers (Rust) for the conversations coding agents keep on disk: Claude Code, Zed",
+  "version": "0.2.0",
+  "summary": "Fast readers (Rust) for the conversations coding agents keep on disk: Claude Code, Codex, OpenCode, Zed",
   "license": null,
   "license_expression": "MIT",
   "home_page": "https://github.com/phil65/tracestore",
@@ -12,11 +12,13 @@
   "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1798355387,
+  "pub_date": 1798359359,
   "project_urls": {
-    "Repository": "https://github.com/phil65/tracestore",
     "Homepage": "https://github.com/phil65/tracestore",
-    "Spec: Zed threads": "https://github.com/zed-industries/zed/blob/main/crates/agent/src/db.rs"
+    "Repository": "https://github.com/phil65/tracestore",
+    "Spec: Zed threads": "https://github.com/zed-industries/zed/blob/main/crates/agent/src/db.rs",
+    "Spec: Codex rollouts": "https://github.com/openai/codex/tree/main/codex-rs/rollout",
+    "Spec: OpenCode sessions": "https://github.com/anomalyco/opencode/blob/dev/packages/schema/src/session-message.ts"
   },
   "has_github_actions": true,
   "has_gitlab_pipeline": null,
