@@ -1,29 +1,30 @@
 {
   "name": "boxfor",
-  "version": "1.0.0",
-  "summary": "Deploy FastAPI, Flask, Django, Node.js, SQLite, or Docker apps to a public HTTPS URL in <1s with zero signup, zero API key, zero CAPTCHA, and zero proof-of-work. Free 72h continuous Linux box; claimable 24/7 KVM.",
+  "version": "1.3.0",
+  "summary": "Deploy FastAPI, Flask, Node.js & SQLite to public HTTPS with no signup. Cloud ngrok/cloudflared tunnel replacement (72-hour anonymous preview with claim URL, laptop closed) + 26-tool Ubuntu 24.04 Linux VM MCP server for AI agents.",
   "license": null,
   "license_expression": "MIT",
   "home_page": "https://boxfor.ai",
   "home_page_source": "project_urls.homepage",
   "maintainer": null,
   "author": null,
-  "repository": "https://boxfor.ai",
-  "repository_source": "project_urls.homepage",
+  "repository": "https://github.com/boxforai/boxfor",
+  "repository_source": "project_urls.repository",
   "download": null,
   "download_source": null,
-  "pub_date": 1798115996,
+  "pub_date": 1798391401,
   "project_urls": {
-    "Documentation": "https://boxfor.ai/skill.md",
     "Remote MCP Server": "https://boxfor.ai/.well-known/mcp.json",
     "Framework Guides": "https://boxfor.ai/docs/guides.md",
+    "LLM Specification": "https://boxfor.ai/llms.txt",
     "Homepage": "https://boxfor.ai",
-    "LLM Specification": "https://boxfor.ai/llms.txt"
+    "Documentation": "https://boxfor.ai/skill.md",
+    "Repository": "https://github.com/boxforai/boxfor"
   },
-  "has_github_actions": null,
+  "has_github_actions": true,
   "has_gitlab_pipeline": null,
-  "has_dependabot": null,
-  "has_pyproject_toml": null,
-  "has_setup_py": null,
-  "has_setup_cfg": null
+  "has_dependabot": false,
+  "has_pyproject_toml": false,
+  "has_setup_py": false,
+  "has_setup_cfg": false
 }
